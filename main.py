@@ -8,14 +8,14 @@ import os
 load_dotenv()
 
 # defining the tool that LLM can call
-def get_weather(city: str) -> str:
-    """Get weather for a given city."""
-    return f"It's always sunny in {city}!"
+def reverse_text(text: str) -> str:
+    """Reverse the given text string and return the result."""
+    return text[::-1]
 
 # Creating an agent
 agent = create_agent(
     model="gpt-4o",
-    tools=[get_weather],
+    tools=[reverse_text],
     system_prompt="You are a helpful assistant",
 )
 
