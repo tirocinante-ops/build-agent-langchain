@@ -26,7 +26,7 @@ class ChatRequest(BaseModel):
 
 @app.get("/")
 def root():
-    return {"message": "Welcome to your first agent"}
+    return {"message": "Welcome to your first agent - v2 live"}
 
 @app.post("/chat")
 def chat(request: ChatRequest):
