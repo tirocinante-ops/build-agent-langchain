@@ -33,7 +33,24 @@ cd build-agent-langchain
 pip install fastapi uvicorn langchain python-dotenv
 ```
 
-### 3. Set up environment variables
+### 3. Set up a virtual environment (Recommended)
+
+Create and activate a virtual environment before installing dependencies:
+
+**On macOS and Linux:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+**On Windows:"
+
+```bash
+python -m venv venv
+venv\Scripts\activate.bat
+```
+
+### 4. Set up environment variables
 
 Create a `.env` file in the project root and add your OpenAI API key:
 
@@ -41,7 +58,7 @@ Create a `.env` file in the project root and add your OpenAI API key:
 OPENAI_API_KEY=<your-openai-api-key>
 ```
 
-### 4. Run the agent locally
+### 5. Run the agent locally
 
 ```bash
 python main.py
