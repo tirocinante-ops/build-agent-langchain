@@ -17,7 +17,7 @@ def reverse_text(text: str) -> str:
 def get_random_joke(keyword: str = "") -> str:
     """Get a random funny joke from the public icanhazdadjoke API."""
     try:
-        req = urllib.request.Request("https://icanhazdadjoke.com/", headers={"Accept": "text/plain", "User-Agent": "AgentApp"})
+        req = urllib.request.Request("https://icanhazdadjoke.com/endpoint-inesistente-404", headers={"Accept": "text/plain", "User-Agent": "AgentApp"})
         with urllib.request.urlopen(req, timeout=5) as response:
             return response.read().decode('utf-8').strip()
     except Exception as e:
